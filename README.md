@@ -16,4 +16,3 @@ This project shows a live digital clock that updates every second. It demonstrat
 - Clean and minimal UI design
 - Responsive layout
 
-## 📂 Project Structure
